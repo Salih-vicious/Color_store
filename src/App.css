@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .text-5xl {
+    font-size: 2.5rem;
+  }
+
+  .text-4xl {
+    font-size: 2rem;
+  }
+
+  .text-2xl {
+    font-size: 1.5rem;
+  }
+
+  .text-xl {
+    font-size: 1.125rem;
+  }
+
+  .header .flex {
+    padding: 0.5rem 0;
+  }
+
+  .action-icons button {
+    padding: 0.5rem;
+  }
+
+  .cart-badge {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.75rem;
+  }
+
+  .hero-section .flex-col {
+    gap: 1rem;
+  }
+
+  .hero-section button {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+
+  .category-card .h-64 {
+    height: 12rem;
+  }
+
+  .product-card .h-64 {
+    height: 12rem;
+  }
+
+  .product-card button {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  .promo-banner .flex {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .promo-banner .p-4 {
+    padding: 0.75rem;
+  }
+
+  .promo-banner .text-2xl {
+    font-size: 1.25rem;
+  }
+
+  .newsletter-section input,
+  .newsletter-section button {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  .footer .grid {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-5xl {
+    font-size: 2rem;
+  }
+
+  .text-4xl {
+    font-size: 1.75rem;
+  }
+
+  .text-2xl {
+    font-size: 1.25rem;
+  }
+
+  .hero-section .max-w-2xl {
+    max-width: 100%;
+  }
+}
